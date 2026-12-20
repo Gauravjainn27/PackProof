@@ -1,0 +1,308 @@
+{
+  "artwork": "A06",
+  "sha256": "24cc8d1fc4eb8976094a6cf504a51dcebe677167f80d9700f1acccea0f33d71b",
+  "source": "VISUAL_TRANSCRIPTION",
+  "extraction": {
+    "panels_seen": [
+      "FRONT",
+      "BACK"
+    ],
+    "product_name": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Matte Sunscreen SPF 50",
+          "panel": "FRONT",
+          "box_2d": [
+            225,
+            56,
+            321,
+            459
+          ]
+        }
+      ]
+    },
+    "variant": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "PA++++, broad spectrum",
+          "panel": "FRONT",
+          "box_2d": [
+            336,
+            57,
+            357,
+            286
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "text": "SPF 50 PA++++",
+        "panel": "FRONT",
+        "box_2d": [
+          404,
+          71,
+          426,
+          173
+        ]
+      },
+      {
+        "text": "No white cast",
+        "panel": "FRONT",
+        "box_2d": [
+          434,
+          71,
+          456,
+          173
+        ]
+      },
+      {
+        "text": "Matte finish",
+        "panel": "FRONT",
+        "box_2d": [
+          464,
+          71,
+          486,
+          165
+        ]
+      }
+    ],
+    "net_quantity": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "50 g",
+          "panel": "FRONT",
+          "box_2d": [
+            903,
+            56,
+            925,
+            110
+          ]
+        },
+        {
+          "text": "Net Qty: 50 g",
+          "panel": "BACK",
+          "box_2d": [
+            325,
+            556,
+            341,
+            641
+          ]
+        }
+      ]
+    },
+    "mrp": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "MRP Rs 499.00",
+          "panel": "BACK",
+          "box_2d": [
+            347,
+            556,
+            363,
+            648
+          ]
+        }
+      ]
+    },
+    "tax_phrase": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "(Inclusive of all taxes)",
+          "panel": "BACK",
+          "box_2d": [
+            350,
+            648,
+            364,
+            732
+          ]
+        }
+      ]
+    },
+    "batch_no": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "manufacturing_date": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Date: 11/2026",
+          "panel": "BACK",
+          "box_2d": [
+            368,
+            556,
+            385,
+            661
+          ]
+        }
+      ]
+    },
+    "expiry": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "manufacturer_name_address": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Raigad 410208, Maharashtra",
+          "panel": "BACK",
+          "box_2d": [
+            412,
+            546,
+            440,
+            900
+          ]
+        }
+      ]
+    },
+    "manufacturing_licence": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+          "panel": "BACK",
+          "box_2d": [
+            444,
+            546,
+            457,
+            686
+          ]
+        }
+      ]
+    },
+    "marketed_by": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbai 400069",
+          "panel": "BACK",
+          "box_2d": [
+            470,
+            546,
+            484,
+            896
+          ]
+        }
+      ]
+    },
+    "customer_care": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Customer care: care@example.com | 1800-000-0000 (Mon-Sat, 10am-6pm)",
+          "panel": "BACK",
+          "box_2d": [
+            496,
+            546,
+            510,
+            840
+          ]
+        }
+      ]
+    },
+    "directions_for_use": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+          "panel": "BACK",
+          "box_2d": [
+            115,
+            546,
+            133,
+            896
+          ]
+        }
+      ]
+    },
+    "cautions": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children. Store in a cool, dry place.",
+          "panel": "BACK",
+          "box_2d": [
+            253,
+            546,
+            292,
+            948
+          ]
+        }
+      ]
+    },
+    "section_headings": [
+      {
+        "text": "DIRECTIONS",
+        "panel": "BACK",
+        "box_2d": [
+          90,
+          546,
+          107,
+          635
+        ]
+      },
+      {
+        "text": "INGREDIENTS",
+        "panel": "BACK",
+        "box_2d": [
+          150,
+          546,
+          167,
+          635
+        ]
+      },
+      {
+        "text": "CAUTION",
+        "panel": "BACK",
+        "box_2d": [
+          231,
+          546,
+          249,
+          607
+        ]
+      }
+    ],
+    "ingredients_block": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "box_2d": [
+        174,
+        546,
+        211,
+        944
+      ],
+      "items_in_printed_order": [
+        "Aqua",
+        "Ethylhexyl Methoxycinnamate",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Glycerin",
+        "Silica",
+        "Niacinamide",
+        "Phenoxyethanol"
+      ]
+    },
+    "notes": ""
+  }
+}

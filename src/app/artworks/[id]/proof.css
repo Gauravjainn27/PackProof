@@ -1,0 +1,189 @@
+.proof {
+  margin: 0 0 24px;
+}
+.proof .proofHead,
+.proofCaption,
+.proofActions {
+  justify-content: space-between;
+}
+.proof .proofHead h2 {
+  margin: 5px 0;
+  font-size: 21px;
+}
+.proofHead div {
+  min-width: 0;
+}
+.proofHead select {
+  max-width: 100%;
+  padding: 9px 13px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.proofGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(285px, 1fr);
+  gap: 28px;
+  margin: 22px 0;
+}
+.proofPreview,
+.waiting {
+  background: #eef2ed;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+}
+.proofPreview > div {
+  position: relative;
+  overflow: hidden;
+}
+.proofPreview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.focusBox {
+  position: absolute;
+  outline: 2px solid #f58220;
+  background: #ffb40024;
+  box-shadow: 0 0 0 100vmax #092a2740;
+  pointer-events: none;
+}
+.proofCaption {
+  padding: 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+.proof details {
+  color: var(--muted);
+  font-size: 13px;
+}
+.proof summary {
+  cursor: pointer;
+}
+.proof code {
+  display: block;
+  word-break: break-all;
+}
+.transcript {
+  min-width: 0;
+}
+.transcript h3 {
+  margin: 6px 0;
+}
+.transcript p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 6px 0 15px;
+}
+.readLines {
+  max-height: 365px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.readLines button {
+  display: block;
+  padding: 10px 14px;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.readLines button[aria-pressed="true"],
+.readLines button:enabled:hover {
+  background: #eaf5d8;
+}
+.readLines button:disabled {
+  opacity: 1;
+  color: #89501d;
+  cursor: default;
+}
+.readLines span {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  text-transform: capitalize;
+  color: var(--muted);
+  font-size: 13px;
+}
+.readLines small {
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+.proofActions,
+.filePick,
+.filePick label,
+.waiting {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.proofActions {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 20px;
+}
+.filePick {
+  flex: 1;
+  min-width: 190px;
+}
+.filePick label {
+  border: 1px solid #b0c6ba;
+  border-radius: 10px;
+  padding: 11px 16px;
+  position: relative;
+  color: var(--pine);
+  font-size: 14px;
+  font-weight: 650;
+  overflow: hidden;
+}
+.filePick label:focus-within {
+  outline: 3px solid var(--pine);
+}
+.filePick input {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+  height: 100%;
+}
+.filePick small {
+  max-width: 100%;
+  color: var(--muted);
+}
+.waiting {
+  justify-content: center;
+  min-height: 130px;
+  margin-top: 20px;
+}
+.proofInfo:not(:empty),
+.proofError:not(:empty) {
+  margin-top: 15px;
+  padding: 11px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #eef6e1;
+}
+.proofError:not(:empty) {
+  background: #fff1e9;
+  color: #953e23;
+}
+@media (max-width: 800px) {
+  .proofGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .proofPreview {
+    padding: 5px;
+  }
+  .proofActions .filePick {
+    flex-basis: 100%;
+  }
+  .proof .proofHead h2 {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,228 @@
+.signoff,
+.versionRow {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  overflow-wrap: anywhere;
+}
+.signoff p,
+.ledger p {
+  font-size: 14px;
+  margin: 12px 0;
+  color: var(--muted);
+}
+.reviewLine,
+.reviewButtons,
+.revDelta,
+.ledger h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.reviewLine button {
+  margin-left: auto;
+}
+.reviewButtons {
+  margin-top: 12px;
+}
+.stations {
+  list-style: none;
+  margin: 10px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.stations li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5f7f5;
+  padding: 14px 10px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-size: 13px;
+}
+.stations small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.dotStage {
+  width: 25px;
+  height: 25px;
+  flex: none;
+  background: #e2e8e4;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 700;
+}
+.stations [data-stage="CURRENT"] {
+  border-color: var(--pine);
+  background: #f0f6e8;
+}
+.stations [data-stage="CURRENT"] .dotStage,
+.stations [data-stage="APPROVED"] .dotStage {
+  background: var(--pine);
+  color: white;
+}
+.stations [data-stage="APPROVED"] {
+  background: #e8f4e9;
+}
+.stations [data-stage="REJECTED"],
+.returnNote,
+.signoff p.flagged,
+.ledger p.flagged {
+  color: #933b21;
+  background: #fff0e6;
+}
+.signoff .returnNote,
+.flagged,
+.released,
+.revDelta {
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+.signoff .returnNote p,
+.ledger blockquote {
+  color: inherit;
+  font-size: 15px;
+  white-space: pre-wrap;
+  margin: 5px 0;
+}
+.signoff .released,
+.ledger .released,
+.revDelta {
+  background: #ecf6e1;
+  color: #244f3b;
+}
+.revDelta {
+  font-size: 14px;
+  background: #f4f6f2;
+}
+.signoff form {
+  background: #f6f8f5;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.signoff label {
+  display: block;
+  font-weight: 700;
+}
+.signoff textarea {
+  display: block;
+  margin: 8px 0;
+  width: 100%;
+  resize: vertical;
+  min-height: 75px;
+  font: inherit;
+  color: inherit;
+  background: white;
+  padding: 10px;
+  border: 1px solid #bbccc2;
+  border-radius: 9px;
+}
+.negative {
+  background: #fff7f1;
+  color: #913619;
+  border: 1px solid #c7805c;
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.negative:hover {
+  background: #ffe6d7;
+}
+.reviewGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 30px;
+}
+.ledger {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ledger h2 {
+  font-size: 20px;
+}
+.ledger small {
+  color: var(--muted);
+}
+.ledger summary {
+  cursor: pointer;
+  color: var(--pine);
+  font-size: 14px;
+  font-weight: 650;
+  padding: 8px 0;
+}
+.ledger code {
+  font-size: 12px;
+  word-break: break-all;
+}
+.ledger .decision {
+  padding-left: 12px;
+  margin-top: 12px;
+  border-left: 3px solid #b7d4c3;
+  font-size: 14px;
+}
+.ledger blockquote {
+  font-size: 14px;
+  background: #f5f7f3;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+.eventList {
+  max-height: 540px;
+  overflow: auto;
+}
+.eventList details {
+  border-top: 1px solid var(--line);
+  padding: 6px 0;
+}
+@media (max-width: 1020px) {
+  .stations {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 750px) {
+  .stations {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stations li {
+    padding: 8px;
+    gap: 6px;
+  }
+  .reviewGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .reviewLine {
+    gap: 7px;
+  }
+  .proofHead {
+    flex-wrap: wrap;
+  }
+  .proofHead h2 {
+    overflow-wrap: anywhere;
+  }
+  .reviewLine strong {
+    font-size: 14px;
+  }
+}
+@media (max-width: 420px) {
+  .stations {
+    grid-template-columns: 1fr;
+  }
+  .stations li div {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+  }
+}

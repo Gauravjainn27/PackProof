@@ -1,0 +1,48 @@
+{
+  "name": "packproof",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "seed": "node --import tsx scripts/seed-products.ts",
+    "spike": "node --import tsx scripts/spike.ts",
+    "validate:csv": "node --import tsx scripts/validate-csv.ts",
+    "preflight": "npm run typecheck && npm test",
+    "review:a07": "node --import tsx scripts/review-a07.ts",
+    "config:check": "node scripts/check-config.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@google/genai": "^3.12.0",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.120.1",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
+    "papaparse": "^5.7.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "private": true
+}

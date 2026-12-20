@@ -1,0 +1,20 @@
+artwork,error_type,detail
+A01,NONE,No automated issues found
+A02,MRP_MISMATCH,"Rule 1.3 | Rs 499 printed, expected Rs 449. | BACK"
+A03,MISSING_NET_QUANTITY,Rule 1.2 | Net quantity absent after visual check of both panels. | Whole pack
+A04,ABSOLUTE_CLAIM,"Rule 3.3 / 3.1 | “100% guaranteed results” contains 100%, guaranteed. | FRONT"
+A04,MEDICAL_CLAIM,Rule 3.2 / 3.1 | “Cures hair fall in 2 weeks” contains cures. | FRONT
+A05,MISSING_INGREDIENT,Rule 1.11 | Ascorbyl Glucoside is missing from the printed list. | Ingredient block
+A06,MISSING_BATCH_NO,Rule 1.5 | Batch number absent after visual check of both panels. | Whole pack
+A06,MISSING_EXPIRY,Rule 1.7 | Expiry absent after visual check of both panels. | Whole pack
+A07,HEADING_SPELLING,Rule 2.2 | DIRECTONS should read DIRECTIONS. | BACK
+A07,INGREDIENT_SPELLING,Rule 2.2 / 1.11 | Niacinamde should read Niacinamide. | Ingredient block
+A07,NAME_SPELLING,Rule 1.1 / 2.2 | 10% Niacinamde Face Serum differs from 10% Niacinamide Face Serum. | FRONT
+A08,NONE,No automated issues found
+A09,QUANTITY_UNIT,"Rule 1.2 | 200 g printed, expected 200 ml. | FRONT + BACK"
+A10,MISSING_CUSTOMER_CARE,Rule 1.10 | Customer care absent after visual check of both panels. | Whole pack
+A10,MISSING_MANUFACTURER_NAME_ADDRESS,Rule 1.8 | Manufacturer and address absent after visual check of both panels. | Whole pack
+A10,MISSING_MANUFACTURING_LICENCE,Rule 1.9 | Manufacturing licence absent after visual check of both panels. | Whole pack
+A11,MISSING_TAX_PHRASE,Rule 1.4 | Inclusive of all taxes absent after visual check of both panels. | Whole pack
+A11,MRP_TOO_SMALL,Rule 2.1 | MRP 4 px vs ingredients 10 px. | BACK + Ingredient block
+A12,NONE,No automated issues found

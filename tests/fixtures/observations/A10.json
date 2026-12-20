@@ -1,0 +1,295 @@
+{
+  "artwork": "A10",
+  "sha256": "978feae9db0b95334ba1cc26137ea83e2bed70b4e94af4214253537cc2561e72",
+  "source": "VISUAL_TRANSCRIPTION",
+  "extraction": {
+    "panels_seen": [
+      "FRONT",
+      "BACK"
+    ],
+    "product_name": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Korean Rice Face Wash",
+          "panel": "FRONT",
+          "box_2d": [
+            225,
+            56,
+            271,
+            459
+          ]
+        }
+      ]
+    },
+    "variant": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "with Rice Water",
+          "panel": "FRONT",
+          "box_2d": [
+            286,
+            57,
+            306,
+            286
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "text": "Gentle daily cleanser",
+        "panel": "FRONT",
+        "box_2d": [
+          354,
+          71,
+          376,
+          233
+        ]
+      },
+      {
+        "text": "Soap free",
+        "panel": "FRONT",
+        "box_2d": [
+          384,
+          71,
+          406,
+          143
+        ]
+      },
+      {
+        "text": "Leaves skin soft",
+        "panel": "FRONT",
+        "box_2d": [
+          414,
+          71,
+          436,
+          195
+        ]
+      }
+    ],
+    "net_quantity": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "100 ml",
+          "panel": "FRONT",
+          "box_2d": [
+            903,
+            56,
+            925,
+            110
+          ]
+        },
+        {
+          "text": "Net Qty: 100 ml",
+          "panel": "BACK",
+          "box_2d": [
+            325,
+            556,
+            341,
+            641
+          ]
+        }
+      ]
+    },
+    "mrp": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "MRP Rs 349.00",
+          "panel": "BACK",
+          "box_2d": [
+            347,
+            556,
+            363,
+            648
+          ]
+        }
+      ]
+    },
+    "tax_phrase": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "(Inclusive of all taxes)",
+          "panel": "BACK",
+          "box_2d": [
+            350,
+            648,
+            364,
+            732
+          ]
+        }
+      ]
+    },
+    "batch_no": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Batch No.: PGB2611A",
+          "panel": "BACK",
+          "box_2d": [
+            368,
+            556,
+            385,
+            673
+          ]
+        }
+      ]
+    },
+    "manufacturing_date": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Date: 11/2026",
+          "panel": "BACK",
+          "box_2d": [
+            389,
+            556,
+            406,
+            661
+          ]
+        }
+      ]
+    },
+    "expiry": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Use before: 10/2028",
+          "panel": "BACK",
+          "box_2d": [
+            410,
+            556,
+            427,
+            664
+          ]
+        }
+      ]
+    },
+    "manufacturer_name_address": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "manufacturing_licence": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "marketed_by": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbai 400069",
+          "panel": "BACK",
+          "box_2d": [
+            454,
+            546,
+            469,
+            896
+          ]
+        }
+      ]
+    },
+    "customer_care": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "directions_for_use": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+          "panel": "BACK",
+          "box_2d": [
+            115,
+            546,
+            133,
+            896
+          ]
+        }
+      ]
+    },
+    "cautions": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children. Store in a cool, dry place.",
+          "panel": "BACK",
+          "box_2d": [
+            253,
+            546,
+            292,
+            948
+          ]
+        }
+      ]
+    },
+    "section_headings": [
+      {
+        "text": "DIRECTIONS",
+        "panel": "BACK",
+        "box_2d": [
+          90,
+          546,
+          107,
+          635
+        ]
+      },
+      {
+        "text": "INGREDIENTS",
+        "panel": "BACK",
+        "box_2d": [
+          150,
+          546,
+          167,
+          635
+        ]
+      },
+      {
+        "text": "CAUTION",
+        "panel": "BACK",
+        "box_2d": [
+          231,
+          546,
+          249,
+          607
+        ]
+      }
+    ],
+    "ingredients_block": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "box_2d": [
+        174,
+        546,
+        211,
+        944
+      ],
+      "items_in_printed_order": [
+        "Aqua",
+        "Sodium Cocoyl Glycinate",
+        "Oryza Sativa (Rice) Extract",
+        "Glycerin",
+        "Cocamidopropyl Betaine",
+        "Sodium Benzoate"
+      ]
+    },
+    "notes": ""
+  }
+}

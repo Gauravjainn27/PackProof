@@ -1,0 +1,350 @@
+{
+  "artwork": "A04",
+  "sha256": "3187342858f4d0e9837d4d8acc7d2beb53b8ded4fcdaefafb7513eb1c86d4196",
+  "source": "VISUAL_TRANSCRIPTION",
+  "extraction": {
+    "panels_seen": [
+      "FRONT",
+      "BACK"
+    ],
+    "product_name": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Rosemary Anti Hair Fall Shampoo",
+          "panel": "FRONT",
+          "box_2d": [
+            225,
+            56,
+            321,
+            459
+          ]
+        }
+      ]
+    },
+    "variant": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "with Biotin",
+          "panel": "FRONT",
+          "box_2d": [
+            336,
+            57,
+            357,
+            286
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "text": "Strengthens hair",
+        "panel": "FRONT",
+        "box_2d": [
+          404,
+          71,
+          426,
+          195
+        ]
+      },
+      {
+        "text": "Reduces hair fall due to breakage",
+        "panel": "FRONT",
+        "box_2d": [
+          434,
+          71,
+          456,
+          322
+        ]
+      },
+      {
+        "text": "Sulphate-mild formula",
+        "panel": "FRONT",
+        "box_2d": [
+          464,
+          71,
+          486,
+          233
+        ]
+      },
+      {
+        "text": "Cures hair fall in 2 weeks",
+        "panel": "FRONT",
+        "box_2d": [
+          495,
+          71,
+          517,
+          270
+        ]
+      },
+      {
+        "text": "100% guaranteed results",
+        "panel": "FRONT",
+        "box_2d": [
+          525,
+          71,
+          547,
+          248
+        ]
+      }
+    ],
+    "net_quantity": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "200 ml",
+          "panel": "FRONT",
+          "box_2d": [
+            903,
+            56,
+            925,
+            110
+          ]
+        },
+        {
+          "text": "Net Qty: 200 ml",
+          "panel": "BACK",
+          "box_2d": [
+            325,
+            556,
+            341,
+            641
+          ]
+        }
+      ]
+    },
+    "mrp": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "MRP Rs 399.00",
+          "panel": "BACK",
+          "box_2d": [
+            347,
+            556,
+            363,
+            648
+          ]
+        }
+      ]
+    },
+    "tax_phrase": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "(Inclusive of all taxes)",
+          "panel": "BACK",
+          "box_2d": [
+            350,
+            648,
+            364,
+            732
+          ]
+        }
+      ]
+    },
+    "batch_no": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Batch No.: PGB2611A",
+          "panel": "BACK",
+          "box_2d": [
+            368,
+            556,
+            385,
+            673
+          ]
+        }
+      ]
+    },
+    "manufacturing_date": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Date: 11/2026",
+          "panel": "BACK",
+          "box_2d": [
+            389,
+            556,
+            406,
+            661
+          ]
+        }
+      ]
+    },
+    "expiry": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Use before: 10/2028",
+          "panel": "BACK",
+          "box_2d": [
+            410,
+            556,
+            427,
+            664
+          ]
+        }
+      ]
+    },
+    "manufacturer_name_address": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Raigad 410208, Maharashtra",
+          "panel": "BACK",
+          "box_2d": [
+            454,
+            546,
+            482,
+            900
+          ]
+        }
+      ]
+    },
+    "manufacturing_licence": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+          "panel": "BACK",
+          "box_2d": [
+            485,
+            546,
+            499,
+            686
+          ]
+        }
+      ]
+    },
+    "marketed_by": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbai 400069",
+          "panel": "BACK",
+          "box_2d": [
+            512,
+            546,
+            526,
+            896
+          ]
+        }
+      ]
+    },
+    "customer_care": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Customer care: care@example.com | 1800-000-0000 (Mon-Sat, 10am-6pm)",
+          "panel": "BACK",
+          "box_2d": [
+            538,
+            546,
+            552,
+            840
+          ]
+        }
+      ]
+    },
+    "directions_for_use": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+          "panel": "BACK",
+          "box_2d": [
+            115,
+            546,
+            133,
+            896
+          ]
+        }
+      ]
+    },
+    "cautions": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children. Store in a cool, dry place.",
+          "panel": "BACK",
+          "box_2d": [
+            253,
+            546,
+            292,
+            948
+          ]
+        }
+      ]
+    },
+    "section_headings": [
+      {
+        "text": "DIRECTIONS",
+        "panel": "BACK",
+        "box_2d": [
+          90,
+          546,
+          107,
+          635
+        ]
+      },
+      {
+        "text": "INGREDIENTS",
+        "panel": "BACK",
+        "box_2d": [
+          150,
+          546,
+          167,
+          635
+        ]
+      },
+      {
+        "text": "CAUTION",
+        "panel": "BACK",
+        "box_2d": [
+          231,
+          546,
+          249,
+          607
+        ]
+      }
+    ],
+    "ingredients_block": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "box_2d": [
+        174,
+        546,
+        211,
+        944
+      ],
+      "items_in_printed_order": [
+        "Aqua",
+        "Sodium Laureth Sulfate",
+        "Cocamidopropyl Betaine",
+        "Rosmarinus Officinalis Leaf Extract",
+        "Biotin",
+        "Panthenol",
+        "Sodium Chloride",
+        "Sodium Benzoate"
+      ]
+    },
+    "notes": ""
+  }
+}

@@ -1,0 +1,128 @@
+.inspection {
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 18px;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+.inspection fieldset {
+  margin: 0 0 12px;
+  border: 1px solid #d9ceb8;
+  border-radius: 10px;
+  background: #fffcf5;
+  min-width: 0;
+}
+.inspection legend,
+.inspection label {
+  font-weight: 650;
+  font-size: 14px;
+}
+.inspection label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 6px 0;
+}
+.inspection input {
+  accent-color: var(--pine);
+}
+.inspection .exportReport {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--pine);
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0 14px 10px 0;
+}
+.inspection .finding {
+  display: grid;
+  width: 100%;
+  text-align: left;
+  padding: 10px 13px;
+  background: #fffaf3;
+  border: 1px solid #efe3d4;
+  border-radius: 10px;
+  gap: 3px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.inspection .finding small {
+  font-weight: 750;
+  color: #984219;
+}
+.inspection .finding span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.inspection .finding[aria-pressed="true"] {
+  border-color: #b3561b;
+  box-shadow: inset 3px 0 #b3561b;
+  background: #fff4e6;
+}
+.issueList {
+  display: grid;
+  gap: 7px;
+  max-height: 340px;
+  overflow: auto;
+}
+.inspection .checkList {
+  margin: 12px 0;
+}
+.inspection .checkList summary {
+  font-weight: 700;
+  color: var(--pine);
+  padding: 6px 0;
+}
+.inspection .checkList div {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  border-bottom: 1px solid var(--line);
+  padding: 5px 0;
+}
+.checkList b {
+  font-size: 11px;
+  color: #8f4c18;
+}
+.checkList b[data-state="PASS"] {
+  color: var(--pine);
+}
+.inspection p[role="alert"] {
+  color: #9d331a;
+}
+.inkDetail {
+  background: #f4f6f3;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+.inkDetail canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.inkDetail figcaption {
+  font-size: 12px;
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+.proofPreview .multiBox {
+  box-shadow: 0 0 0 2px #fff5;
+}
+@media (min-width: 801px) {
+  .evidencePane {
+    position: sticky;
+    top: 18px;
+    align-self: start;
+  }
+}
+@media (max-width: 800px) {
+  .evidencePane {
+    min-width: 0;
+  }
+  .issueList {
+    max-height: 265px;
+  }
+}

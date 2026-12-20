@@ -1,0 +1,308 @@
+{
+  "artwork": "A03",
+  "sha256": "a352e41b29b6be671c602a49746e4e082356a36c995e9012f10c0f264e3065e8",
+  "source": "VISUAL_TRANSCRIPTION",
+  "extraction": {
+    "panels_seen": [
+      "FRONT",
+      "BACK"
+    ],
+    "product_name": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "10% Niacinamide Face Serum",
+          "panel": "FRONT",
+          "box_2d": [
+            225,
+            56,
+            321,
+            459
+          ]
+        }
+      ]
+    },
+    "variant": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "with Zinc",
+          "panel": "FRONT",
+          "box_2d": [
+            336,
+            57,
+            357,
+            286
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "text": "Helps reduce the look of pores",
+        "panel": "FRONT",
+        "box_2d": [
+          404,
+          71,
+          426,
+          300
+        ]
+      },
+      {
+        "text": "Controls excess oil",
+        "panel": "FRONT",
+        "box_2d": [
+          434,
+          71,
+          456,
+          218
+        ]
+      },
+      {
+        "text": "Fragrance free",
+        "panel": "FRONT",
+        "box_2d": [
+          464,
+          71,
+          486,
+          180
+        ]
+      }
+    ],
+    "net_quantity": {
+      "status": "NOT_FOUND",
+      "confidence": "HIGH",
+      "occurrences": []
+    },
+    "mrp": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "MRP Rs 549.00",
+          "panel": "BACK",
+          "box_2d": [
+            326,
+            556,
+            342,
+            648
+          ]
+        }
+      ]
+    },
+    "tax_phrase": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "(Inclusive of all taxes)",
+          "panel": "BACK",
+          "box_2d": [
+            329,
+            648,
+            343,
+            732
+          ]
+        }
+      ]
+    },
+    "batch_no": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Batch No.: PGB2611A",
+          "panel": "BACK",
+          "box_2d": [
+            347,
+            556,
+            364,
+            673
+          ]
+        }
+      ]
+    },
+    "manufacturing_date": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Date: 11/2026",
+          "panel": "BACK",
+          "box_2d": [
+            368,
+            556,
+            385,
+            661
+          ]
+        }
+      ]
+    },
+    "expiry": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Use before: 10/2028",
+          "panel": "BACK",
+          "box_2d": [
+            389,
+            556,
+            406,
+            664
+          ]
+        }
+      ]
+    },
+    "manufacturer_name_address": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Raigad 410208, Maharashtra",
+          "panel": "BACK",
+          "box_2d": [
+            433,
+            546,
+            461,
+            900
+          ]
+        }
+      ]
+    },
+    "manufacturing_licence": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+          "panel": "BACK",
+          "box_2d": [
+            464,
+            546,
+            478,
+            686
+          ]
+        }
+      ]
+    },
+    "marketed_by": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbai 400069",
+          "panel": "BACK",
+          "box_2d": [
+            491,
+            546,
+            505,
+            896
+          ]
+        }
+      ]
+    },
+    "customer_care": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Customer care: care@example.com | 1800-000-0000 (Mon-Sat, 10am-6pm)",
+          "panel": "BACK",
+          "box_2d": [
+            517,
+            546,
+            531,
+            840
+          ]
+        }
+      ]
+    },
+    "directions_for_use": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+          "panel": "BACK",
+          "box_2d": [
+            115,
+            546,
+            133,
+            896
+          ]
+        }
+      ]
+    },
+    "cautions": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "occurrences": [
+        {
+          "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children. Store in a cool, dry place.",
+          "panel": "BACK",
+          "box_2d": [
+            253,
+            546,
+            292,
+            948
+          ]
+        }
+      ]
+    },
+    "section_headings": [
+      {
+        "text": "DIRECTIONS",
+        "panel": "BACK",
+        "box_2d": [
+          90,
+          546,
+          107,
+          635
+        ]
+      },
+      {
+        "text": "INGREDIENTS",
+        "panel": "BACK",
+        "box_2d": [
+          150,
+          546,
+          167,
+          635
+        ]
+      },
+      {
+        "text": "CAUTION",
+        "panel": "BACK",
+        "box_2d": [
+          231,
+          546,
+          249,
+          607
+        ]
+      }
+    ],
+    "ingredients_block": {
+      "status": "PRESENT",
+      "confidence": "HIGH",
+      "box_2d": [
+        174,
+        546,
+        211,
+        944
+      ],
+      "items_in_printed_order": [
+        "Aqua",
+        "Niacinamide",
+        "Zinc PCA",
+        "Glycerin",
+        "Pentylene Glycol",
+        "Xanthan Gum",
+        "Phenoxyethanol"
+      ]
+    },
+    "notes": ""
+  }
+}
