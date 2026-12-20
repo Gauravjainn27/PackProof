@@ -24,9 +24,11 @@ if (!(Test-Path .env.local)) { Copy-Item .env.example .env.local }
 npm.cmd run seed
 ~~~
 
-For a **fresh** project only, apply `migrations/001` through `006` in numeric order in the Supabase SQL Editor, using the full .sql filenames. Review and execute `.local/products.sql`. Create six confirmed synthetic email/password test users in Supabase Auth. Fill UUIDs in a private copy of `scripts/link-profiles.sql` and run that copy once. Verify six distinct roles, eight products and a private artwork-files bucket.
+For a **new, dedicated** Supabase project, run `node scripts/fresh-setup.mjs` after the seed command above. Review and execute the generated `.local/FRESH-PROJECT.sql` in Supabase SQL Editor once. This is a single transaction combining migrations 001–006 and the eight supplied products. Skip this if the schema is already installed.
 
 Configure the nine settings from `.env.example` in `.env.local`. Use the same Supabase project for all three Supabase settings. The first configured Gemini model must support the extraction schema and images on the project's free quota. Never check in keys, login details or private outputs.
+
+Only on a dedicated project, run `node scripts/team.mjs --create` to create and verify six confirmed synthetic testers. It writes the credentials to local ignored files under `.local/`. Retain these privately for repeat runs. This command uses Auth admin privileges and refuses unrelated accounts. Existing configured projects with their own users should skip it.
 
 ~~~powershell
 npm.cmd run config:check
