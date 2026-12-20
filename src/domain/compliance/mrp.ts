@@ -41,5 +41,5 @@ export function isNextTo(a: Box, b: Box, maxGap = 0.08): boolean {
 }
 
 export function hasTaxPhrase(text: string): boolean {
-  return /inclusive\s+of\s+all\s+taxes/i.test(text);
+  return /\binclusive\s+of\s+all\s+taxes\b/i.test(text);
 }
