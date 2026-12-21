@@ -59,6 +59,8 @@ The baseline has 19 data rows across 12 IDs, including three NONE rows. `node --
 
 ## Corrections and failure cases
 
+- The first Windows run passed 133 of 134 tests. A 6 px SVG price tag yielded no measurable height on that machine. The test had assumed a specific system font. Fixed bitmap glyphs make the input reproducible, and the A01 and A11 checks still use the original artwork. The Windows rerun at commit 82ca216 passed all 134 tests and the Next.js build.
+
 - An early AI suggestion treated A09 as a disagreement between panels. Reading both labels showed the same wrong unit. The comparison must use the master even when both panels agree.
 - A proposed fixed 1.15 size multiplier would flag the clean A01 MRP at approximately 11 px against 10 px. The sheet requires at least the reference size. The current measurement separates uncertainty from a definite failure.
 - On A11, filtering at 85% of the upper glyph-height estimate left too little ink evidence. The current 80% component filter retains small digits. This filter selects samples for measurement. It does not relax the compliance threshold.
@@ -66,6 +68,10 @@ The baseline has 19 data rows across 12 IDs, including three NONE rows. `node --
 - Further cases covered by the workflow include stale tabs, repeated decisions, blank rejection reasons, a mid-review revision and two competing attempts to release a file.
 
 ## Verification boundaries and AI assistance
+
+On 21 December 2026, the AI-assisted Supabase setup combined the six scripts and seed into one hosted migration. The live check matched all eight products against the CSV, including ingredient order and prices in paise. The artwork bucket was private with a 10 MiB limit. Direct browser access to the ten application tables and timing view was denied. The server checks the authenticated identity and role before using an elevated key.
+
+The Supabase security advisor flagged nine functions with a session-dependent search path. A follow-up migration pinned their lookup paths. Migration 001 includes the same settings for fresh installs. All 15 application functions had restricted execution grants. A temporary two-event audit chain verified under Asia/Kolkata, and the trigger blocked an update and a deletion. The test transaction rolled back its sample rows. These checks covered database permissions and integrity. Account sign-in, actual image transfer and model extraction each need separate live tests.
 
 The local reference build exercised the workflow with test accounts, a local PostgreSQL database and stand-ins for hosted services. The reference suite tests the rule engine, permissions and database transitions. In a clean Linux workspace with Node 24, the AI-assisted release check ran a lockfile install, type checking, 134 tests across 14 files and the production Webpack build successfully. Against that local production server, the login page returned 200, both page redirects returned 307 and both protected API checks returned 401 with private, no-store caching. The offline run reproduced the numbered CSV byte for byte. Local passes do not establish live Gemini accuracy, hosted sign-in or public availability. The reproducible hosted checks are in `ACCEPTANCE.md`.
 

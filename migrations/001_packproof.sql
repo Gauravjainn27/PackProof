@@ -487,3 +487,14 @@ begin
     end loop;
   end if;
 end $$;
+
+-- Pin the original nine invoker functions. Their table and function references are schema qualified.
+alter function public.recover_stale_extractions(interval) set search_path = pg_catalog, pg_temp;
+alter function public.forbid_mutation() set search_path = pg_catalog, pg_temp;
+alter function public.audit_hash(text,integer,text,uuid,jsonb,timestamptz) set search_path = pg_catalog, pg_temp;
+alter function public.append_audit_event(uuid,text,uuid,jsonb) set search_path = pg_catalog, pg_temp;
+alter function public.verify_audit_chain(uuid) set search_path = pg_catalog, pg_temp;
+alter function public.create_version(uuid,uuid,text,text,text,integer,integer,integer) set search_path = pg_catalog, pg_temp;
+alter function public.set_inspection_status(uuid,text) set search_path = pg_catalog, pg_temp;
+alter function public.submit_for_review(uuid,uuid) set search_path = pg_catalog, pg_temp;
+alter function public.record_review_action(uuid,uuid,text,text) set search_path = pg_catalog, pg_temp;
