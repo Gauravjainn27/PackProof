@@ -59,6 +59,10 @@ The baseline has 19 data rows across 12 IDs, including three NONE rows. `node --
 
 ## Corrections and failure cases
 
+- The Windows A07 trial hit a 503 and then a 90 s timeout on Gemini 3.8 Flash. The first Flash-Lite call failed without a usable HTTP status. The next Gemini 3.5 Flash-Lite read took 7.313 s and reported 1,525 input and 2,132 output tokens. That is one successful call. All three deliberate misspellings were present in its console output.
+- The same run returned a standalone PILGRIM logo as a product name and dropped “MRP” from the price. Replaying these text changes on the reference boxes exposed two extra failures. The prompt now requests the printed prefixes and excludes logos. For this pack family a standalone brand mark is ignored only beside a separate multiword name on the same panel. Other names remain subject to comparison.
+- When the reader returns just a price, batch identifier or expiry date, the designer can check the adjacent prefix on the original. Eligible checks are restricted by the server, recorded in the inspection report and shown to the approvers. An unchecked prefix requires review. The amount must still match. Raw model output stays unchanged. The prompt and inspection versions were incremented. The original A07 timing predates these changes.
+
 - The first Windows run passed 133 of 134 tests. A 6 px SVG price tag yielded no measurable height on that machine. The test had assumed a specific system font. Fixed bitmap glyphs make the input reproducible, and the A01 and A11 checks still use the original artwork. The Windows rerun at commit 82ca216 passed all 134 tests and the Next.js build.
 
 - An early AI suggestion treated A09 as a disagreement between panels. Reading both labels showed the same wrong unit. The comparison must use the master even when both panels agree.

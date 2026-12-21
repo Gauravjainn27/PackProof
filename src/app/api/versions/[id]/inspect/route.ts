@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { validPrefixes } from "@/domain/compliance/printed-labels";
 import { allowWrite, identify, fail, json } from "@/lib/auth";
 import { backend } from "@/lib/session";
 import { mayCreate } from "@/lib/access";
@@ -13,6 +14,7 @@ const body = z.strictObject({
   artwork: z.uuid(),
   runId: z.uuid(),
   previous: z.uuid().nullable(),
+  verifiedPrefixes: z.array(z.enum(["mrp", "batch_no", "expiry"])).max(3).default([]),
   confirmed: z.array(z.string().max(64)).max(13),
 });
 export async function POST(
@@ -53,16 +55,19 @@ export async function POST(
       confirmed.some((k) => !missing.includes(k))
     )
       return fail("Check the missing declarations again.", 400);
+    const verified = input.data.verifiedPrefixes;
+    if (!validPrefixes(run.extraction, verified))
+      return fail("Check the printed labels again.", 400);
     const file = await getOriginal(id);
     if (!file) return fail("Original unavailable.", 404);
-    const report = await inspect(run.extraction, p, file.bytes, confirmed);
+    const report = await inspect(run.extraction, p, file.bytes, confirmed, verified);
     const { error, data } = await backend().rpc("save_inspection", {
       p_actor: a.profile.id,
       p_version: id,
       p_product: p.id,
       p_run: runId,
       p_rules:
-        (process.env.RULES_VERSION || "pilgrim-rules-v1") + "/inspector-1",
+        (process.env.RULES_VERSION || "pilgrim-rules-v1") + "/inspector-2",
       p_report: report,
       p_previous: previous,
     });

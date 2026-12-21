@@ -40,6 +40,7 @@ export type Report = {
   overall: "ISSUES_FOUND" | "NEEDS_REVIEW" | "NO_AUTOMATED_ISSUES";
   product: string;
   confirmed: Field[];
+  verifiedPrefixes?: import("./printed-labels").Prefix[];
   findings: Finding[];
   checks: {
     code: string;

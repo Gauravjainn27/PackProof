@@ -1,4 +1,5 @@
 import sharp from "sharp";
+import { productLines, prefixChecks, validPrefixes, type Prefix } from "./printed-labels";
 import {
   toNormalisedBox,
   toPixelBox,
@@ -66,10 +67,13 @@ export async function inspect(
   p: Product,
   image: Buffer,
   confirmations: readonly string[] = [],
+  verifiedPrefixes: readonly Prefix[] = [],
 ): Promise<Report> {
   const confirmed = missingFields(e).filter((k) => confirmations.includes(k));
   if (confirmed.length !== confirmations.length)
     throw Error("Invalid absence confirmation");
+  if (!validPrefixes(e, verifiedPrefixes)) throw Error("Invalid label confirmation");
+  const possible = prefixChecks(e);
   const findings: Finding[] = [];
   const skip = new Set<string>();
   function add(
@@ -142,7 +146,7 @@ export async function inspect(
   ) {
     if (visible(k)) e[k].occurrences.forEach(fn);
   }
-  each("product_name", (o) => {
+  if (visible("product_name")) productLines(e).forEach((o) => {
     const a = norm(o.text),
       b = norm(p.product_name);
     if (a !== b) {
@@ -184,14 +188,15 @@ export async function inspect(
       );
     else if (
       c.status === "UNREADABLE" ||
-      !/(?:\bMRP\s*[:.-]?\s*Rs\.?|₹)\s*\d/i.test(o.text)
+      (!verifiedPrefixes.includes("mrp") &&
+       !/(?:\bMRP\s*[:.-]?\s*Rs\.?|₹)\s*\d/i.test(o.text))
     )
       add(
         "1.3",
         "MRP_FORMAT",
         "Verify MRP label, currency and amount in " + o.text + ".",
         [o],
-        c.status === "UNREADABLE",
+        c.status === "UNREADABLE" || possible.includes("mrp"),
       );
   });
   const meta = await sharp(image).metadata();
@@ -235,12 +240,13 @@ export async function inspect(
       );
   });
   each("batch_no", (o) => {
-    if (!/\bbatch\s+no\b\.?\s*[:#-]?\s*[A-Z0-9]+/i.test(o.text))
+    if (!verifiedPrefixes.includes("batch_no") && !/\bbatch\s+no\b\.?\s*[:#-]?\s*[A-Z0-9]+/i.test(o.text))
       add(
         "1.5",
         "BATCH_LABEL",
         "Expected Batch No. followed by a value. Read " + o.text + ".",
         [o],
+        possible.includes("batch_no"),
       );
   });
   each("manufacturing_date", (o) => {
@@ -253,7 +259,7 @@ export async function inspect(
       );
   });
   each("expiry", (o) => {
-    if (!/\b(?:use before|expiry)\b/i.test(o.text) || !monthYear(o.text))
+    if ((!verifiedPrefixes.includes("expiry") && !/\b(?:use before|expiry)\b/i.test(o.text)) || !monthYear(o.text))
       add(
         "1.7",
         "EXPIRY_FORMAT",
@@ -261,6 +267,7 @@ export async function inspect(
           o.text +
           ".",
         [o],
+        possible.includes("expiry"),
       );
   });
   each("manufacturer_name_address", (o) => {
@@ -486,6 +493,7 @@ export async function inspect(
   return {
     product: p.product_code,
     confirmed,
+    verifiedPrefixes: [...verifiedPrefixes],
     findings,
     checks,
     measurements,

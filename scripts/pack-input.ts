@@ -5,6 +5,7 @@ import {
   ExtractionSchema,
   type Extraction,
 } from "../src/services/vision/schema";
+import { productLines } from "../src/domain/compliance/printed-labels";
 import { matchProduct } from "../src/domain/compliance/matching";
 import { parseMrpPaise } from "../src/domain/compliance/mrp";
 import type { Product } from "../src/lib/access";
@@ -26,7 +27,7 @@ export const products: Product[] = Papa.parse<Record<string, string>>(
 export function productFor(e: Extraction) {
   const match = matchProduct(
     {
-      productName: e.product_name.occurrences[0]?.text,
+      productName: productLines(e)[0]?.text,
       variant: e.variant.occurrences[0]?.text,
       ingredients: e.ingredients_block.items_in_printed_order,
       netQuantityTexts: e.net_quantity.occurrences.map((o) => o.text),

@@ -11,6 +11,7 @@ import {
 } from "@/domain/compliance/report";
 import { toCheckResultsCsv } from "@/domain/compliance/csv";
 import type { View } from "@/lib/version-data";
+import { prefixChecks, prefixLabels, type Prefix } from "@/domain/compliance/printed-labels";
 import "./inspection.css";
 
 export function DetailCrop({ url, o }: { url: string; o: Evidence }) {
@@ -71,6 +72,7 @@ export function InspectionPanel({
   const saved = v.inspection,
     report = saved?.report;
   const [confirm, setConfirm] = useState<Field[]>(report?.confirmed ?? []);
+  const [verified, setVerified] = useState<Prefix[]>(report?.verifiedPrefixes ?? []);
   const [work, setWork] = useState(false);
   const [pending, transition] = useTransition();
   const [err, setErr] = useState("");
@@ -79,6 +81,7 @@ export function InspectionPanel({
   const e = v.run?.extraction;
   if (!e || v.run?.status !== "COMPLETED") return null;
   const absent = missingFields(e);
+  const labels = prefixChecks(e);
   const editable = designer && ["UPLOADED", "INSPECTED"].includes(v.status);
   const errors =
     report?.findings.filter((f) => f.status === "FAIL").length || 0;
@@ -96,6 +99,7 @@ export function InspectionPanel({
           artwork,
           runId: v.run?.id,
           confirmed: confirm,
+          verifiedPrefixes: verified,
           previous: saved?.id ?? null,
         }),
       });
@@ -148,6 +152,9 @@ export function InspectionPanel({
             <br />
             Human sign-off is still required for printing.
           </p>
+          {!!report.verifiedPrefixes?.length && (
+            <p>Designer checked the printed labels for {report.verifiedPrefixes.map(k => prefixLabels[k]).join(", ")}.</p>
+          )}
           <div className="issueList">
             {report.findings.map((f, i) => (
               <button
@@ -216,6 +223,17 @@ export function InspectionPanel({
       )}
       {editable && (
         <>
+          {labels.length > 0 && (
+            <fieldset disabled={busy}>
+              <legend>Check the printed labels</legend>
+              <p>The reader captured only a value. Tick a box only if the original shows the label beside that value. Leave it unticked if missing or unclear.</p>
+              {labels.map(k => <label key={k}>
+                <input type="checkbox" checked={verified.includes(k)}
+                  onChange={ev => setVerified(ev.target.checked ? [...verified,k] : verified.filter(v => v !== k))} />
+                {prefixLabels[k]} beside {e[k].occurrences[0].text}
+              </label>)}
+            </fieldset>
+          )}
           {absent.length > 0 && (
             <fieldset disabled={busy}>
               <legend>Confirm missing text</legend>

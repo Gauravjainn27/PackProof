@@ -95,12 +95,12 @@ for (const { artwork, sha, image, e, p } of pack) {
     run.prompt_version !== PROMPT_VERSION ||
     run.preprocess_version !== PREPROCESS_VERSION ||
     saved.rules_version !==
-      (process.env.RULES_VERSION || "pilgrim-rules-v1") + "/inspector-1"
+      (process.env.RULES_VERSION || "pilgrim-rules-v1") + "/inspector-2"
   ) {
     results.push({ artwork, status: "OLD_SETTINGS", expected });
     continue;
   }
-  const r = await inspect(parsed.data, p, image, saved.report.confirmed);
+  const r = await inspect(parsed.data, p, image, saved.report.confirmed, saved.report.verifiedPrefixes);
   const actual = tags(r);
   const status = !isDeepStrictEqual(r, saved.report)
     ? "REPORT_DIFFERS"
