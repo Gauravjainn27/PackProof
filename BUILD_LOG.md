@@ -57,6 +57,19 @@ The reference `output/check_results.csv` is produced by running the deterministi
 
 The baseline has 19 data rows across 12 IDs, including three NONE rows. `node --import tsx scripts/check-pack.ts` checks all 13 images. `npm run validate:csv` checks formatting and coverage. Neither command calls Gemini. `scripts/check-saved.ts` compares actual stored inspections when available. Differences need visual review.
 
+## What happened in the sandbox on 21 December 2026
+
+The Windows app ran on localhost with hosted Supabase Auth, Storage and PostgreSQL. These observations cover selected live reads and the review workflow. The numbered CSV above remains a separate offline regression run.
+
+| Example | What the reviewer saw | What the saved data showed |
+| --- | --- | --- |
+| A02, Rosemary Hair Growth Oil | The back panel showed ₹499 against a ₹449 master. The Design lead accepted the layout. Brand returned v1 with a Rule 1.3 correction. | A fresh model read produced the price. The app required a rejection reason and retained both decisions on v1. |
+| A02_v2, same artwork | The price fell by ₹50 and the finding count went from one to zero. The first approval had to be repeated. | The corrected image had already been processed in another draft. The cache supplied the transcription and the inspector ran all 17 checks again. Five distinct reviewers approved v2 in order. Only v2 became printable. The verifier checked 16 events across both versions. |
+| A04, shampoo | Selecting the guarantee finding highlighted the line on the front panel. | The fresh extraction led to two CSV rows. The cure and guarantee claims each violated the approved claims rule (3.1) and a separate wording rule (3.2 or 3.3). Grouping by claim gives the designer two edits to make. |
+| A11, Red Vine Face Serum | The ₹649 price matched the master, but the digits measured 4 px against 10 px for the ingredient reference. | Rule 2.1 failed on the original pixels. The first report kept Rule 1.4 open for a human check because the reader could not find the tax phrase. The original has no such phrase beside the price. |
+
+Two checks mattered during the handoff. Regulatory could see the corrected artwork while Brand was still reviewing it, but the approval button was unavailable. The rejected version retained its original finding and comment after release of v2. A reviewer can inspect both states in Version history and use Verify history to compare the decisions with the audit log.
+
 ## Corrections and failure cases
 
 - The Windows A07 trial hit a 503 and then a 90 s timeout on Gemini 3.8 Flash. The first Flash-Lite call failed without a usable HTTP status. The next Gemini 3.5 Flash-Lite read took 7.313 s and reported 1,525 input and 2,132 output tokens. That is one successful call. All three deliberate misspellings were present in its console output.
@@ -75,7 +88,7 @@ The baseline has 19 data rows across 12 IDs, including three NONE rows. `node --
 
 On 21 December 2026, the AI-assisted Supabase setup combined the six scripts and seed into one hosted migration. The live check matched all eight products against the CSV, including ingredient order and prices in paise. The artwork bucket was private with a 10 MiB limit. Direct browser access to the ten application tables and timing view was denied. The server checks the authenticated identity and role before using an elevated key.
 
-The Supabase security advisor flagged nine functions with a session-dependent search path. A follow-up migration pinned their lookup paths. Migration 001 includes the same settings for fresh installs. All 15 application functions had restricted execution grants. A temporary two-event audit chain verified under Asia/Kolkata, and the trigger blocked an update and a deletion. The test transaction rolled back its sample rows. These checks covered database permissions and integrity. Account sign-in, actual image transfer and model extraction each need separate live tests.
+The Supabase security advisor flagged nine functions with a session-dependent search path. A follow-up migration pinned their lookup paths. Migration 001 includes the same settings for fresh installs. All 15 application functions had restricted execution grants. A temporary two-event audit chain verified under Asia/Kolkata, and the trigger blocked an update and a deletion. The test transaction rolled back its sample rows. These checks covered database permissions and integrity. The sandbox run above separately exercised account sign-in, image transfer and model extraction.
 
 The local reference build exercised the workflow with test accounts, a local PostgreSQL database and stand-ins for hosted services. The reference suite tests the rule engine, permissions and database transitions. In a clean Linux workspace with Node 24, the AI-assisted release check ran a lockfile install, type checking, 134 tests across 14 files and the production Webpack build successfully. Against that local production server, the login page returned 200, both page redirects returned 307 and both protected API checks returned 401 with private, no-store caching. The offline run reproduced the numbered CSV byte for byte. Local passes do not establish live Gemini accuracy, hosted sign-in or public availability. The reproducible hosted checks are in `ACCEPTANCE.md`.
 
